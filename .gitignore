@@ -1,3 +1,15 @@
+# IDE
 .idea/
-target/
 *.iml
+
+# 构建产物
+out/
+四顶棋.jar
+*.class
+
+# 系统文件
+.DS_Store
+Thumbs.db
+.gitignore
+# JRE（自带运行时，不纳入版本控制）
+jre/pushed.txt
